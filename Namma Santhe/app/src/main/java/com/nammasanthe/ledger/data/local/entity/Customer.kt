@@ -1,0 +1,15 @@
+package com.nammasanthe.ledger.data.local.entity
+
+import androidx.room.Entity
+import androidx.room.PrimaryKey
+
+@Entity(tableName = "customers")
+data class Customer(
+    @PrimaryKey(autoGenerate = true)
+    val id: Int = 0,
+    val name: String,
+    val phone: String,
+    val totalCredit: Double = 0.0,
+    val totalPaid: Double = 0.0,
+    val pendingDues: Double = 0.0
+)
